@@ -1,0 +1,47 @@
+O Bicho Chamado Inteligência Artificial (IA)
+Na boa, a Inteligência Artificial (IA) é um dos assuntos mais massa que a gente estuda em
+Engenharia. É aquela área da Ciência da Computação que tenta fazer máquinas pensarem e
+agirem como a gente: raciocinar, aprender, sacar as coisas e tomar decisões. O professor Alex
+Barradas mandou bem na aula introdutória ao dizer que a IA é tipo uma tecnologia de uso
+geral, comparável até com a eletricidade, saca? Ela está se espalhando por tudo quanto é
+canto.
+Olhando para a história, a parada começou a esquentar mesmo em 1956, lá na Conferência de
+Dartmouth. Basicamente, a galera se reuniu querendo criar sistemas que aprendessem
+sozinhos. De lá para cá, foi só tiro: teve programa provando teorema matemático, a linguagem
+LISP, o chatbot super rudimentar Eliza, e os famosos sistemas especialistas baseados em
+regras. O ápice veio em 1997 quando o Deep Blue da IBM simplesmente detonou o campeão
+de xadrez Garry Kasparov. No século XXI, com a evolução dos computadores, a gente pulou
+para abordagens probabilísticas, o boom do Machine Learning (Aprendizado de Máquina) e as
+redes neurais. Isso abriu as portas para robótica, visão computacional, e processamento de
+linguagem natural. E agora, estamos no auge do Deep Learning e da IA generativa, o que cria
+texto e imagem, tipo o que a gente está usando direto.
+Um ponto chave que discutimos é a diferença entre IA fraca e IA forte. A fraca é a que a gente
+vê todo dia, projetada para uma tarefa específica: filtro de spam, recomendação da Netflix, etc.
+Já a IA forte é o sonho de consumo: um sistema que consiga realmente entender, aprender e
+ser criativo como um humano. Sinceramente? A gente ainda está longe disso. A capacidade
+humana de misturar conhecimento de diferentes áreas e ter ideias originais é algo único.
+Nos slides, o professor deu uns exemplos top de aprendizado supervisionado. É onde a
+máquina aprende com dados rotulados. É como ela sabe se um e-mail é spam ou não, prevê o
+preço de um carro, ou verifica se o combustível está ok. E a IA generativa, essa modinha atual,
+faz o que? Ela vasculha um monte de dados para achar padrões e cria algo novo a partir deles.
+O exemplo do Ronaldinho Gaúcho na aula foi perfeito para entender isso: ele via o futebol,
+absorvia o domínio da bola e, a partir desse conhecimento, gerava inúmeras formas diferentes
+de dominar e jogar. A IA generativa é assim: ela absorve um monte de dados e gera conteúdo
+novo e variado, como textos e imagens. Inclusive, o professor lembrou da gente, alunos de
+Engenharia da Computação, que criamos a IA para resolver os problemas que nós definimos,
+seja um algoritmo complexo ou, talvez, achar a melhor cafeteria da cidade, já que a gente é
+viciado em café!
+Apesar da IA ser uma ferramenta de resolução de problemas poderosa, essa capacidade toda
+gera umas questões engraçadas. O Barradas contou que perguntou para uma IA qual era o
+tema principal dos alunos de Ciência da Computação. A resposta? Resolver problemas. Aí a
+piada: se a IA resolve tudo, a gente perde o emprego!
+Claro que nem tudo são flores. O potencial da IA é gigantesco, mas traz umas preocupações
+éticas e sociais cabulosas. Por mais que os sistemas fiquem autônomos, o humano ainda está
+no driver's seat, desenvolvendo tudo. Precisamos urgentemente discutir privacidade, como os
+dados são usados, regulamentação e direitos autorais. A reflexão final da aula é bem profunda:
+se a IA um dia nos superar, a gente não pode esquecer que fomos nós que a criamos.
+Em resumo, a IA é uma ferramenta poderosíssima e em constante mudança. Ela tem o poder
+de virar nosso mundo de cabeça para baixo no trabalho e na vida, mas a gente, como futuro
+engenheiro, tem que ser responsável no desenvolvimento, garantir que haja regulamentação
+justa e ficar ligado nas consequências sociais e éticas. A tecnologia avança, mas a nossa
+responsabilidade tem que avançar junto.
